@@ -10,8 +10,6 @@ Soum is a Saudi marketplace for buying and selling secondhand products, with liv
 
 ## My role
 
-**Senior Software Engineer** · March 2019 – July 2022
-
 I worked across the web and mobile stack as the product scaled into one of the leading marketplaces in Saudi Arabia.
 
 ## What I built
